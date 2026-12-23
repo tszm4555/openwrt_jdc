@@ -8,17 +8,8 @@ import json
 import os
 import subprocess
 
-REPOSITORY = "jetsun-builds/openwrt_jdc"
-OLD_RELEASES = {
-    409156660: "JDCloud-25.12.2-NSS-11",
-    409135702: "AX3600-25.12.2-NSS-2",
-    408270962: "JDCloud-25.12.2-NSS-9",
-    404636529: "JDCloud-25.12.2-NSS-8",
-    404551992: "JDCloud-25.12.2-NSS-7",
-    404983994: "AX3600-25.12.2-NSS-1",
-    403941174: "JDCloud",
-    403904443: "IPQ807X",
-}
+REPOSITORY = "tszm4555/openwrt_jdc"
+OLD_RELEASES = {}
 
 
 def main():
